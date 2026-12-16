@@ -5,7 +5,7 @@ Data analyst based in Bogotá, Colombia, working at the intersection of **analyt
 **Open to:** remote GTM Engineer, RevOps & AI Ops, AI Automation, Analytics Engineer and LLM evaluation roles · paid in USD · based in UTC-5, same working hours as US Eastern / Central.
 
 - **Now:** Senior Data Analyst on an AI product account at a global marketing group (Nov 2026 –). Automated the monthly survey-to-deck reporting flow (Apps Script) and built two internal agents now in pilot.
-- **Before:** Associate at an expert-network consulting firm (2025–2026), where I also owned automation: ~6 agents and n8n workflows for expert outreach, scheduling and client analytics, plus a supervisor that tracked their KPIs; trained ~15 team leads (train-the-trainer).
+- **Before:** Associate at an expert-network consulting firm (2025–2026), where I also owned automation: ~6 agents and n8n workflows for expert outreach, scheduling and client analytics, plus a supervisor that tracked their KPIs; wrote the manuals and trained ~15 people (train-the-trainer).
 - **Internship:** commercial & marketing intern at a global pharma company (2024): sales-force KPI reporting for 200+ reps across 3 countries, automated with Excel Power Query.
 - HubSpot Academy certified: **Revenue Operations** and **Sales Software** (Dec 2026) · B.A. Business Administration (CESA) · English C2 (EF SET 77) · Spanish native
 
