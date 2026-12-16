@@ -2,22 +2,28 @@
 
 Data analyst based in Bogotá, Colombia, working at the intersection of **analytics, AI automation and RevOps**. I build agents and workflows that remove manual work from business teams, and I measure whether they actually helped.
 
-- Senior Data Analyst on an AI product account at a global marketing group: automated survey-to-deck reporting and built internal agents
-- Previously: built ~6 agents and workflows for expert outreach, scheduling and client analytics at a consulting firm, and trained 15 people to use them; sales-force KPI analytics across 3 countries at a global pharma company
-- HubSpot certified: **Revenue Operations** and **Sales Hub Software** (Dec 2026)
-- English C1 · Spanish native
+**Open to:** remote GTM Engineer, RevOps & AI Ops, AI Automation, Analytics Engineer and LLM evaluation roles · paid in USD · based in UTC-5, same working hours as US Eastern / Central.
 
-#### Portfolio
+- **Now:** Senior Data Analyst on an AI product account at a global marketing group (Nov 2026 –). Automated the monthly survey-to-deck reporting flow (Apps Script) and built two internal agents now in pilot.
+- **Before:** Associate at an expert-network consulting firm (2025–2026), where I also owned automation: ~6 agents and n8n workflows for expert outreach, scheduling and client analytics, plus a supervisor that tracked their KPIs; trained ~15 team leads (train-the-trainer).
+- **Internship:** commercial & marketing intern at a global pharma company (2024): sales-force KPI reporting for 200+ reps across 3 countries, automated with Excel Power Query.
+- HubSpot Academy certified: **Revenue Operations** and **Sales Software** (Dec 2026) · B.A. Business Administration (CESA) · English C2 (EF SET 77) · Spanish native
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [revops-lead-engine](https://github.com/juansvelasquez67-eng/revops-lead-engine) | Lead enrichment with LLM guardrails, explainable scoring, SLA routing, HubSpot payload | Python, Claude, HubSpot API |
-| [n8n-ai-workflows](https://github.com/juansvelasquez67-eng/n8n-ai-workflows) | 4 importable workflows: lead follow-up, scheduling agent, KPI digest, automation supervisor | n8n, AI agents, Google Workspace |
-| [process-bottleneck-analyzer](https://github.com/juansvelasquez67-eng/process-bottleneck-analyzer) | Where a team loses time and what to automate first, from an event log | Python, pandas, Streamlit |
-| [survey-insights-automation](https://github.com/juansvelasquez67-eng/survey-insights-automation) | Survey export → validation, significance-tested insights, chart plan | Google Apps Script, Gemini |
-| [llm-eval-rubrics](https://github.com/juansvelasquez67-eng/llm-eval-rubrics) | Weighted rubrics, code checks + LLM judge, human calibration | Python, promptfoo |
-| [saas-revenue-dbt](https://github.com/juansvelasquez67-eng/saas-revenue-dbt) | Funnel by source, MRR bridge, NRR, tested | dbt, DuckDB, SQL |
-| [portafolio-analitica-ia](https://github.com/juansvelasquez67-eng/portafolio-analitica-ia) | Agent that writes a P&L close memo using only audited SQL metrics | Python, SQL, Claude tool use |
+📫 [LinkedIn](https://www.linkedin.com/in/juan-sebastian-v-324467234)
+
+#### Portfolio, by role
+
+| Role | Project | What it shows | Stack |
+|---|---|---|---|
+| RevOps / GTM | [revops-lead-engine](https://github.com/juansvelasquez67-eng/revops-lead-engine) | Dedupe and lead-to-account matching, LLM enrichment with guardrails, explainable scoring, capacity-aware SLA routing, HubSpot sync | Python, Claude, HubSpot API |
+| AI automation | [n8n-ai-workflows](https://github.com/juansvelasquez67-eng/n8n-ai-workflows) | 5 workflows imported and smoke-tested in n8n: lead intake, scheduling agent with deterministic booking checks, KPI digest, supervisor, error alerts | n8n, AI agents, Google Workspace |
+| AI automation / BizOps | [survey-insights-automation](https://github.com/juansvelasquez67-eng/survey-insights-automation) | Survey export → validation, significance-tested insights, auto-built charts | Google Apps Script, Gemini |
+| AI Ops / BizOps | [process-bottleneck-analyzer](https://github.com/juansvelasquez67-eng/process-bottleneck-analyzer) | Business-hours wait time, bottlenecks and an automation ranking with USD/month savings | Python, pandas, Streamlit |
+| Analytics Engineering | [saas-revenue-dbt](https://github.com/juansvelasquez67-eng/saas-revenue-dbt) | Funnel by source, MRR bridge, NRR and retention cohorts, unit-tested and linted in CI | dbt, DuckDB, SQL |
+| Analytics Engineering | [portafolio-analitica-ia](https://github.com/juansvelasquez67-eng/portafolio-analitica-ia) | Agent that writes a P&L close memo using only audited SQL metrics | Python, SQL, Claude tool use |
+| LLM evaluation | [llm-eval-rubrics](https://github.com/juansvelasquez67-eng/llm-eval-rubrics) | Weighted rubrics, code checks + LLM judge, Cohen's kappa against human labels | Python, promptfoo |
+
+Every project has tests and CI, and its README says plainly what has and has not been run against live services.
 
 #### Tools I use
 
