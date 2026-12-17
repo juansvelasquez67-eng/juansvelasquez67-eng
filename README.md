@@ -23,7 +23,9 @@ Data analyst based in Bogotá, Colombia, working at the intersection of **analyt
 | Analytics Engineering | [portafolio-analitica-ia](https://github.com/juansvelasquez67-eng/portafolio-analitica-ia) | Agent that writes a P&L close memo using only audited SQL metrics | Python, SQL, Claude tool use |
 | LLM evaluation | [llm-eval-rubrics](https://github.com/juansvelasquez67-eng/llm-eval-rubrics) | Weighted rubrics, code checks + LLM judge, Cohen's kappa against human labels | Python, promptfoo |
 
-Every project has tests and CI, and its README says plainly what has and has not been run against live services.
+The six projects from Dec 2026 have tests and CI (portafolio-analitica-ia is an earlier project without CI), and each README says plainly what has and has not been run against live services.
+
+**How I build:** I use Claude Code as a pair programmer, the same way I build agents at work. I define the problem, the business rules and the acceptance tests, review every change, and can walk through every design decision. That is why you will see Claude as a co-author in the commits.
 
 #### Tools I use
 
